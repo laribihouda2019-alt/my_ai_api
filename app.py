@@ -1,8 +1,6 @@
 # ==============================
 # جاهز للاستخدام: Flask API + AI كامل
 # ==============================
-!pip install flask-ngrok joblib pandas -q
-
 from flask import Flask, request, jsonify
 from flask_ngrok import run_with_ngrok
 import joblib
